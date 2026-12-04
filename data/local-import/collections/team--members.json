@@ -136,5 +136,35 @@
     "photoUrl": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/avatars/zohre_salimi.jpg",
     "socials": [],
     "title": "Co-organizer"
+  },
+  "team/3/members/0": {
+    "name": "Rachel Saunders",
+    "order": 0,
+    "photo": "/images/people/rachel-saunders.jpg",
+    "photoUrl": "/images/people/rachel-saunders.jpg",
+    "socials": [],
+    "title": "Firebase DevRel"
+  },
+  "team/3/members/1": {
+    "name": "Abdel Sghiouar",
+    "order": 1,
+    "photo": "/images/people/abdel-sghiouar.jpg",
+    "photoUrl": "/images/people/abdel-sghiouar.jpg",
+    "socials": [
+      {
+        "icon": "linkedin",
+        "link": "https://www.linkedin.com/in/sabdelfettah/",
+        "name": "LinkedIn"
+      }
+    ],
+    "title": "Google Cloud DevRel"
+  },
+  "team/3/members/2": {
+    "name": "Mikael Kent Svensson",
+    "order": 2,
+    "photo": "/images/people/placeholder-person.svg",
+    "photoUrl": "/images/people/placeholder-person.svg",
+    "socials": [],
+    "title": "Google Sweden"
   }
 }

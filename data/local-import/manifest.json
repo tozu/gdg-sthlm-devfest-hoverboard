@@ -15,25 +15,25 @@
     },
     "partners": {
       "file": "collections/partners.json",
-      "documents": 2,
+      "documents": 3,
       "kind": "content",
       "personal": false
     },
     "partners/*/items": {
       "file": "collections/partners--items.json",
-      "documents": 5,
+      "documents": 6,
       "kind": "content",
       "personal": false
     },
     "team": {
       "file": "collections/team.json",
-      "documents": 3,
+      "documents": 4,
       "kind": "content",
       "personal": false
     },
     "team/*/members": {
       "file": "collections/team--members.json",
-      "documents": 10,
+      "documents": 13,
       "kind": "content",
       "personal": false
     },

@@ -6,5 +6,9 @@
   "partners/1": {
     "title": "General Partners",
     "order": 1
+  },
+  "partners/2": {
+    "title": "Workshop Venue Sponsor",
+    "order": 2
   }
 }

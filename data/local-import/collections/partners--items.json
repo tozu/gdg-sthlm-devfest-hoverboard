@@ -28,5 +28,11 @@
     "logoUrl": "/images/logos/google.svg",
     "name": "Google",
     "url": "https://about.google/"
+  },
+  "partners/2/items/000": {
+    "order": 0,
+    "logoUrl": "/images/logos/umain.png",
+    "name": "Umain",
+    "url": "https://www.umain.com"
   }
 }
